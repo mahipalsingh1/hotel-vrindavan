@@ -1,0 +1,124 @@
+.rooms-section {
+  background: #fbf7f1;
+  padding: 90px 40px;
+}
+
+.rooms-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HEADER */
+.rooms-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.rooms-header .section-tag {
+  color: #c55a2d;
+  font-size: 14px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.rooms-header h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 48px;
+  margin: 10px 0;
+  color: #2f1f16;
+}
+
+.rooms-header p {
+  color: #6b5b52;
+  font-size: 18px;
+}
+
+/* GRID */
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.room-card {
+  background: #fffaf6;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+  transition: transform 0.3s easeAttached Bathroom;
+}
+
+.room-card:hover {
+  transform: translateY(-6px);
+}
+
+.room-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* HIGHLIGHT (DELUXE) */
+.room-card.highlight {
+  border: 2px solid #f0a32f;
+}
+
+/* CONTENT */
+.room-content {
+  padding: 26px;
+}
+
+.room-content h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  margin-bottom: 4px;
+}
+
+.room-content .hindi {
+  color: #7c6a60;
+  font-size: 15px;
+}
+
+.price {
+  font-size: 34px;
+  color: #c55a2d;
+  font-weight: 700;
+  margin: 16px 0;
+}
+
+.price span {
+  font-size: 16px;
+  color: #7c6a60;
+  font-weight: 400;
+}
+
+.room-content ul {
+  list-style: none;
+  margin-bottom: 22px;
+}
+
+.room-content ul li {
+  margin-bottom: 10px;
+  color: #6b5b52;
+  font-size: 15px;
+}
+
+/* BUTTON */
+.book-btn-room {
+  display: block;
+  text-align: center;
+  background: #c55a2d;
+  color: #fff;
+  padding: 14px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .rooms-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  background: #faf7f2;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #7a3e1d;
+  color: #fff;
+}
+
+.navbar nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar .btn {
+  background: #f4c430;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: #000;
+}
+
+.logo .hindi {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo .eng {
+  font-size: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: #ccc;
+}
